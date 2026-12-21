@@ -2,18 +2,20 @@
 
 ### One Website. Unlimited Games.
 
+**▶ Play live: https://gameverse-60500.web.app**
+
 GAMEVERSE is a dark neon gaming hub with **46 playable browser games** in one place — **36 2D games + 10 3D games** (3D car, bike, FPS, zombie, and space games). Browse by category, search instantly, save favorites, earn XP and coins, unlock achievements, take on a daily challenge, and climb the leaderboards.
 
 Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 
-> **Project showcase repository:** this repo documents the GAMEVERSE project. The source code is **not** included here, and there is **no public demo link yet**.
+> **Hosting:** GAMEVERSE is hosted on **Firebase** at https://gameverse-60500.web.app — that is the one live hosting. GitHub Pages hosting is **disabled** for this repo; this GitHub repository keeps the source (`index.html`) and documentation.
 
-## What's new in this upgrade
+## What's new
 
-- **46 playable games** — 36 2D games + 10 new 3D games (3D car, bike, FPS, zombie, and space)
-- **7 clean ad slots ready** in the layout
-- **Privacy, Terms, About, and Contact pages** added
-- **Monetization ready** — pending a public site launch and Google AdSense approval (ads are not live yet)
+- **Live on Firebase:** https://gameverse-60500.web.app
+- **46 playable games** — 36 2D games + 10 3D games (3D car, bike, FPS, zombie, and space)
+- **Adsterra ads adding** — 7 clean ad slots ready in the layout
+- **Privacy, Terms, About, and Contact pages** in place
 - Cover art for all games, difficulty levels, NEW badges, and Surprise Me
 - Improved mobile and laptop experience
 
@@ -37,9 +39,9 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 
 **More 2D games:** Tower Defense, Dungeon Escape, Platform Jumper, Neon Invaders, Bomber Arena, Word Search, Crossword Challenge, Minesweeper, Solitaire Peaks, Turbo Checkers, Pool Billiards, Table Tennis, Golf Challenge, Cooking Master, Farm Simulator
 
-### 3D games (10) — NEW
+### 3D games (10)
 
-10 new 3D games across car racing, bike racing, FPS, zombie, and space themes.
+10 3D games across car racing, bike racing, FPS, zombie, and space themes.
 
 ## Features
 
@@ -61,23 +63,21 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 
 ## Ads & monetization status
 
-- **7 clean ad slots** are built into the layout and ready to use.
+- **Adsterra ads are being added** — 7 clean ad slots are built into the layout.
 - **Privacy, Terms, About, and Contact pages** are in place.
-- Monetization is **ready to enable, but not live yet**: it is pending a public site launch and Google AdSense approval. No ad revenue is being claimed at this stage.
+- The live site is hosted on Firebase: https://gameverse-60500.web.app
 
 ## Honest limits / current status
 
 - **Guest profile:** the current version uses a guest profile experience rather than account sign-up.
 - **2-player is same-device only:** two-player play happens on one shared device/screen — it is not online multiplayer.
-- **No public demo link yet:** GAMEVERSE is not publicly hosted at the moment, so there is no live link to share.
-- **Ads not live yet:** ad slots and policy pages are ready, but monetization depends on a public launch and AdSense approval.
-- **Source code not included:** this is a showcase/documentation repository only; the game source code is not published here.
+- **One hosting only:** the live site is Firebase (https://gameverse-60500.web.app). GitHub Pages is disabled and is not used for hosting; this repo keeps `index.html` as source.
 
 ## Setup
 
-There is nothing to install or run from this repository yet, because the source code and a public demo are not public at this stage.
+Just open the live site — no download or sign-up: **https://gameverse-60500.web.app**
 
-For a demo walkthrough, contact Sunil:
+For questions or a demo walkthrough, contact Sunil:
 
 - Email: ss8017260@gmail.com
 - GitHub: [@ss8017260](https://github.com/ss8017260)
