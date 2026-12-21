@@ -2,13 +2,22 @@
 
 ### One Website. Unlimited Games.
 
-GAMEVERSE is a dark neon gaming hub with **21 fully playable browser games** in one place — browse by category, search instantly, save favorites, earn XP and coins, unlock achievements, take on a daily challenge, and climb the leaderboards.
+GAMEVERSE is a dark neon gaming hub with **36 fully playable browser games** in one place — browse by category, search instantly, save favorites, earn XP and coins, unlock achievements, take on a daily challenge, and climb the leaderboards.
 
 Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 
 > **Project showcase repository:** this repo documents the GAMEVERSE project. The source code is **not** included here, and there is **no public demo link yet**.
 
-## Games (21)
+## What's new in this upgrade
+
+- **36 playable games** — the original 21 plus 15 new games
+- **Cover art for all games**
+- **Difficulty levels**
+- **NEW badges** on the newly added games
+- **Surprise Me** — jump into a random game
+- **Improved mobile and laptop experience**
+
+## Games (36)
 
 ### Action
 - Space Shooter
@@ -45,9 +54,30 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 - Fruit Catcher
 - Bubble Shooter
 
+### New games (15) — NEW
+- Tower Defense — NEW
+- Dungeon Escape — NEW
+- Platform Jumper — NEW
+- Neon Invaders — NEW
+- Bomber Arena — NEW
+- Word Search — NEW
+- Crossword Challenge — NEW
+- Minesweeper — NEW
+- Solitaire Peaks — NEW
+- Turbo Checkers — NEW
+- Pool Billiards — NEW
+- Table Tennis — NEW
+- Golf Challenge — NEW
+- Cooking Master — NEW
+- Farm Simulator — NEW
+
 ## Features
 
-- 21 fully playable browser games across Action, Arcade, Racing, Puzzle, Strategy, Sports, and Casual categories
+- 36 fully playable browser games (21 original + 15 new)
+- Cover art for every game
+- Difficulty levels
+- NEW badges highlighting the latest games
+- Surprise Me random-game picker
 - Category filters to browse games by type
 - Instant search to find a game quickly
 - Favorites to keep your go-to games handy
@@ -56,7 +86,7 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 - Daily challenge
 - Leaderboards
 - Admin dashboard
-- Keyboard and touch controls, so games work on desktop and mobile
+- Keyboard and touch controls, with an improved experience on both mobile and laptop
 - Dark neon gaming-hub interface
 
 ## Honest limits / current status
