@@ -4,7 +4,7 @@
 
 **▶ Play live: https://gameverse-60500.web.app**
 
-GAMEVERSE is a dark neon gaming hub with **46 playable browser games** in one place — **36 2D games + 10 3D games** (3D car, bike, FPS, zombie, and space games). Browse by category, search instantly, save favorites, earn XP and coins, unlock achievements, take on a daily challenge, and climb the leaderboards.
+GAMEVERSE is a dark neon gaming hub with **59 playable browser games** in one place — **48 2D games + 11 3D games** (3D car, bike, FPS, zombie, and space games). With **Poki-style discovery**, browse by category, search instantly, save favorites, earn XP and coins, unlock achievements, take on a daily challenge, and climb the leaderboards.
 
 Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 
@@ -13,15 +13,16 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 ## What's new
 
 - **Live on Firebase:** https://gameverse-60500.web.app
-- **46 playable games** — 36 2D games + 10 3D games (3D car, bike, FPS, zombie, and space)
+- **59 playable games** — 48 2D games + 11 3D games (3D car, bike, FPS, zombie, and space)
+- **Poki-style discovery** — category browsing, instant search, cover art, NEW badges, favorites, and Surprise Me to find games fast
 - **Adsterra ads adding** — 7 clean ad slots ready in the layout
 - **Privacy, Terms, About, and Contact pages** in place
 - Cover art for all games, difficulty levels, NEW badges, and Surprise Me
 - Improved mobile and laptop experience
 
-## Games (46)
+## Games (59)
 
-### 2D games (36)
+### 2D games (48)
 
 **Action:** Space Shooter, Zombie Survival, Ninja Adventure
 
@@ -39,13 +40,14 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 
 **More 2D games:** Tower Defense, Dungeon Escape, Platform Jumper, Neon Invaders, Bomber Arena, Word Search, Crossword Challenge, Minesweeper, Solitaire Peaks, Turbo Checkers, Pool Billiards, Table Tennis, Golf Challenge, Cooking Master, Farm Simulator
 
-### 3D games (10)
+### 3D games (11)
 
-10 3D games across car racing, bike racing, FPS, zombie, and space themes.
+11 3D games across car racing, bike racing, FPS, zombie, and space themes.
 
 ## Features
 
-- 46 playable browser games (36 2D + 10 3D)
+- 59 playable browser games (48 2D + 11 3D)
+- Poki-style discovery with category browsing and instant search
 - Cover art for every game
 - Difficulty levels
 - NEW badges highlighting the latest games
@@ -60,28 +62,3 @@ Built by **Sunil Kumar** ([@ss8017260](https://github.com/ss8017260)).
 - Admin dashboard
 - Keyboard and touch controls, with an improved experience on both mobile and laptop
 - Dark neon gaming-hub interface
-
-## Ads & monetization status
-
-- **Adsterra ads are being added** — 7 clean ad slots are built into the layout.
-- **Privacy, Terms, About, and Contact pages** are in place.
-- The live site is hosted on Firebase: https://gameverse-60500.web.app
-
-## Honest limits / current status
-
-- **Guest profile:** the current version uses a guest profile experience rather than account sign-up.
-- **2-player is same-device only:** two-player play happens on one shared device/screen — it is not online multiplayer.
-- **One hosting only:** the live site is Firebase (https://gameverse-60500.web.app). GitHub Pages is disabled and is not used for hosting; this repo keeps `index.html` as source.
-
-## Setup
-
-Just open the live site — no download or sign-up: **https://gameverse-60500.web.app**
-
-For questions or a demo walkthrough, contact Sunil:
-
-- Email: ss8017260@gmail.com
-- GitHub: [@ss8017260](https://github.com/ss8017260)
-
-## Author
-
-**Sunil Kumar** — Web Developer & AI Video Creator
